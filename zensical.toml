@@ -23,7 +23,16 @@ nav = [
     "Section1/le_branchement_conditionnel.md",
     "Section1/les_boucles_while.md",
   ] },
-  
+  { "Section 2" = [
+    "Section2/les_fonctions.md",
+  ]},
+  { "Section 3" = [
+    "Section3/les_classes.md",
+  ]},
+  {"Glossaire" = [
+    "glossaire.md"
+
+  ]},
 ]
 
 # extra_css = ["stylesheets/extra.css"]

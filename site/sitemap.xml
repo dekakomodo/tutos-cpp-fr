@@ -24,4 +24,13 @@
       <url>
         <loc>https://www.example.com/Section1/les_boucles_while/</loc>
       </url>
+      <url>
+        <loc>https://www.example.com/Section2/les_fonctions/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/Section3/les_classes/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/glossaire/</loc>
+      </url>
 </urlset>
