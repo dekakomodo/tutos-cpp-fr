@@ -11,7 +11,7 @@ int main(){
 }
 
 ```
-> Certes ce programme fonctionne, il n'est peu pratique; s'il fallait lister tout les nombres de 1 à 100 on y serait pour une étérnité.
+> Certes ce programme fonctionne, il n'est peu pratique; s'il fallait lister tout les nombres de 1 à 100 on y serait pour une éternité.
 
 ## La notion de boucle
 Une boucle `while` nous permet d'éxecuter du code tant qu'une condition est respectée.

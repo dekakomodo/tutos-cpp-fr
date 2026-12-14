@@ -12,7 +12,7 @@ std::cout << expression; //On affiche le résultat à l'écran
 >On remarque que l'écran affiche *10* et non `5 * (4-2)`, c'est-à-dire que le compilateur peut effectuer nos calculs comme le ferait une calculatrice. 
 
 ## Un exemple
-Imaginons que nous dévelopions un jeu vidéo, où le score du joueur doit être augmenté. Voici comment on pourrait le faire, grâce à une variable et aux opérations.
+Imaginons que nous développions un jeu vidéo, où le score du joueur doit être augmenté. Voici comment on pourrait le faire, grâce à une variable et aux opérations.
 
 ``` c++
 int score {0}; //on store le score dans une variable
@@ -53,7 +53,7 @@ Comme on a vu, pour faire nos opérations arithmétiques on a utilisé des *opé
 [reste]: https://fr.wikipedia.org/wiki/Reste "Par exemple le reste de la division 7 / 2 est 1 puisque 2 * 3 + 1 = 5."
 
 ??? note
-    Il existe des opérateurs qui ne sont pas dédiés à l'arithmétique. Il seront donc couverts dans une prochaine section.
+    Il existe des opérateurs qui ne sont pas dédiés à l'arithmétique. Ils seront donc couverts dans une prochaine section.
 
 ### Des opérations entre plusieurs variables
 Au lieu de se contenter d'additioner des variables avec des nombres, pourquoi ne pas additioner des variables avec d'autres variables ou de les multiplier entre elles?

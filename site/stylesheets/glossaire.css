@@ -1,0 +1,75 @@
+
+/* ========================================
+   GLOSSARY
+   ======================================== */
+
+/* Definition list */
+.glossary dl {
+    margin: 1.5em 0;
+}
+
+/* Terms */
+.glossary dt {
+    margin-top: 1.4em;
+    font-size: 1.05em;
+    font-weight: 650;
+}
+
+/* Term emphasis */
+.glossary dt strong {
+    color: var(--md-primary-fg-color);
+    letter-spacing: 0.025em;
+}
+
+/* Definitions */
+.glossary dd {
+    margin: 0.45em 0 0 0;
+    padding: 0.15em 0 0.15em 1em;
+    border-left: 2px solid var(--md-default-fg-color--lightest);
+    color: var(--md-default-fg-color--light);
+    line-height: 1.65;
+}
+
+/* Inline code */
+.glossary dd code {
+    border-radius: 4px;
+    padding: 0.1em 0.35em;
+    font-size: 0.85em;
+}
+
+/* ========================================
+   LETTER HEADINGS
+   ======================================== */
+
+.glossary h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    margin-top: 2.8em;
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid var(--md-default-fg-color--lightest);
+    font-size: 1.5em;
+    font-weight: 750;
+}
+
+/* Small accent underneath the letter */
+.glossary h2::after {
+    content: "";
+    height: 3px;
+    width: 2em;
+    background: var(--md-primary-fg-color);
+    border-radius: 2px;
+}
+
+.glossary dt {
+    transition: color 150ms ease;
+}
+
+.glossary dl:has(dt:hover) dt:hover {
+    color: var(--md-primary-fg-color);
+}
+
+.glossary dt:hover + dd {
+    border-left-color: var(--md-primary-fg-color);
+    transition: border-color 150ms ease;
+}
